@@ -21,11 +21,12 @@
 
 
 
-<p align="center">
-  <img src="pictures/celesync.jpg" width="200" />
-</p>
+
 <p align="center">
   <img src="pictures/cover.jpg" width="400" />
+</p>
+<p align="center">
+  <img src="pictures/celesync.jpg" width="150" />
 </p>
 
 本项目使用 SG92R 180° 舵机拨动墙上开关的远程控制器。接收端使用 ESP8266 最小系统板（ESP-12F，USB 转串口 CH340）。本项目针对老式豆式开关进行改良，兼容新式开关（需改 3D 模型参数）
