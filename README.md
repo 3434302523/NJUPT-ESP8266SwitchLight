@@ -5,13 +5,20 @@
 南京邮电大学电装实习-远程遥控开关/智能物联网项目
 
 
-![ESP8266](https://img.shields.io/badge/ESP8266-ESP--12F-E7352C?style=flat-square)
-![Arduino](https://img.shields.io/badge/Arduino-IDE-00979D?style=flat-square)
+![ESP8266](https://img.shields.io/badge/ESP8266-ESP--12F-E7352C)
+![Arduino](https://img.shields.io/badge/Arduino-IDE-00979D)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Servo](https://img.shields.io/badge/舵机-SG92R-orange?style=flat-square)
 ![RF](https://img.shields.io/badge/遥控-433MHz-success?style=flat-square)
 
 </div>
+
+<div align="center">
+  
+[抖音](https://v.douyin.com/ayE_5xzojjI/) | [B站](https://www.bilibili.com/video/BV1Ndk9zXEiF/?share_source=copy_web&vd_source=3d7c86694db556b9445cd1cf624d1d6e) | [小红书](https://www.xiaohongshu.com/discovery/item/6b16c49900000000130057ac?source=webshare&xhsshare=pc_web&xsec_token=ABUHpGq89Tzyl8E3revGwdKB9DtwTIT5JGR4ndu2W2Khs=&xsec_source=pc_share)
+
+</div>
+
 
 
 <p align="center">
@@ -20,6 +27,7 @@
 <p align="center">
   <img src="pictures/cover.jpg" width="400" />
 </p>
+
 本项目使用 SG92R 180° 舵机拨动墙上开关的远程控制器。接收端使用 ESP8266 最小系统板（ESP-12F，USB 转串口 CH340）。本项目针对老式豆式开关进行改良，兼容新式开关（需改 3D 模型参数）
 
 # 一、元器件购买
