@@ -48,6 +48,8 @@
 | 13 | 433 发射遥控器 | JiloT | Y34A-433M 四键 | | [淘宝](https://e.tb.cn/h.jsFdUXEtOwe5WrI?tk=2toT6k9ux7J) |
 | 14 | UV 胶 + 美甲灯 | - | - | | [淘宝](https://e.tb.cn/h.jILNvfs6uQhIER4?tk=jvbS6k9JiKR) |
 | 15 | 排母 | - | 1×4P、1×7P、1×9P | | [淘宝](https://e.tb.cn/h.juaptvrZLqi9yO8?tk=DiIG6k9sYgx) |
+
+**ESP8266成品板链接：https://m.tb.cn/h.jIqCObc**
 # 二、硬件部分
 ## 控制方式
 控制方式1：手机连接板子的 WiFi 热点后打开网页
